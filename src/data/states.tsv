@@ -1,0 +1,37 @@
+# name	capital	ceoWebsite	lokSabhaSeats	vidhanSabhaSeats	code	mapColumn	mapRow
+Andhra Pradesh	Amaravati	ceoandhra.nic.in	25	175	AP	4	5
+Arunachal Pradesh	Itanagar	ceoarec.nic.in	2	60	AR	8	2
+Assam	Dispur	ceoassam.nic.in	14	126	AS	7	3
+Bihar	Patna	ceobihar.nic.in	40	243	BR	5	2
+Chhattisgarh	Raipur	ceochhattisgarh.nic.in	11	90	CG	4	3
+Goa	Panaji	ceogoa.nic.in	2	40	GA	2	6
+Gujarat	Gandhinagar	ceo.gujarat.gov.in	26	182	GJ	2	4
+Haryana	Chandigarh	ceoharyana.nic.in	10	90	HR	2	2
+Himachal Pradesh	Shimla	himachalceo.nic.in	4	68	HP	3	1
+Jharkhand	Ranchi	jharkhandceo.nic.in	14	81	JH	5	3
+Karnataka	Bengaluru	ceokarnataka.kar.nic.in	28	224	KA	3	5
+Kerala	Thiruvananthapuram	ceo.kerala.gov.in	20	140	KL	3	6
+Madhya Pradesh	Bhopal	ceomadhyapradesh.nic.in	29	230	MP	3	3
+Maharashtra	Mumbai	ceo.maharashtra.gov.in	48	288	MH	3	4
+Manipur	Imphal	ceomanipur.nic.in	2	60	MN	8	4
+Meghalaya	Shillong	ceomeghalaya.nic.in	2	60	ML	7	4
+Mizoram	Aizawl	ceomizoram.nic.in	1	40	MZ	8	5
+Nagaland	Kohima	ceonagaland.nic.in	1	60	NL	8	3
+Odisha	Bhubaneswar	ceoodisha.nic.in	21	147	OD	5	4
+Punjab	Chandigarh	ceopunjab.nic.in	13	117	PB	1	1
+Rajasthan	Jaipur	ceorajasthan.nic.in	25	200	RJ	2	3
+Sikkim	Gangtok	ceosikkim.nic.in	1	32	SK	6	2
+Tamil Nadu	Chennai	elections.tn.gov.in	39	234	TN	4	6
+Telangana	Hyderabad	ceotelangana.nic.in	17	119	TG	4	4
+Tripura	Agartala	ceotripura.nic.in	2	60	TR	7	5
+Uttar Pradesh	Lucknow	ceouttarapradesh.nic.in	80	403	UP	4	2
+Uttarakhand	Dehradun	ceo.uk.gov.in	5	70	UK	4	1
+West Bengal	Kolkata	ceowestbengal.nic.in	42	294	WB	6	3
+Jammu and Kashmir	Srinagar	ceojammukashmir.nic.in	5	90	JK	2	0
+Ladakh	Leh	None	1	0	LA	3	0
+Delhi	New Delhi	ceodelhi.nic.in	7	70	DL	3	2
+Chandigarh	Chandigarh	ceochandigarh.nic.in	1	0	CH	2	1
+Puducherry	Puducherry	ceopuducherry.nic.in	1	30	PY	5	6
+Andaman and Nicobar Islands	Port Blair	andamanceo.nic.in	1	0	AN	7	7
+Dadra and Nagar Haveli and Daman and Diu	Daman	None	2	0	DD	2	5
+Lakshadweep	Kavaratti	None	1	0	LD	2	7

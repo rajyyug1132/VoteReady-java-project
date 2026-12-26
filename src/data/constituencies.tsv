@@ -1,0 +1,544 @@
+# state	number	name
+Andaman and Nicobar Islands	1	Andaman & Nicobar Islands
+Andhra Pradesh	1	Araku (St)
+Andhra Pradesh	2	Srikakulam
+Andhra Pradesh	3	Vizianagaram
+Andhra Pradesh	4	Visakhapatnam
+Andhra Pradesh	5	Anakapalle
+Andhra Pradesh	6	Kakinada
+Andhra Pradesh	7	Amalapuram (Sc)
+Andhra Pradesh	8	Rajahmundry
+Andhra Pradesh	9	Narsapuram
+Andhra Pradesh	10	Eluru
+Andhra Pradesh	11	Machilipatnam
+Andhra Pradesh	12	Vijayawada
+Andhra Pradesh	13	Guntur
+Andhra Pradesh	14	Narsaraopet
+Andhra Pradesh	15	Bapatla (Sc)
+Andhra Pradesh	16	Ongole
+Andhra Pradesh	17	Nandyal
+Andhra Pradesh	18	Kurnoolu
+Andhra Pradesh	19	Ananthapur
+Andhra Pradesh	20	Hindupur
+Andhra Pradesh	21	Kadapa
+Andhra Pradesh	22	Nellore
+Andhra Pradesh	23	Thirupathi(Sc)
+Andhra Pradesh	24	Rajampet
+Andhra Pradesh	25	Chittoor(Sc)
+Arunachal Pradesh	1	Arunachal West
+Arunachal Pradesh	2	Arunachal East
+Assam	1	Kokrajhar
+Assam	2	Dhubri
+Assam	3	Barpeta
+Assam	4	Darrang-Udalguri
+Assam	5	Guwahati
+Assam	6	Diphu
+Assam	7	Karimganj
+Assam	8	Silchar
+Assam	9	Nagaon
+Assam	10	Kaziranga
+Assam	11	Sonitpur
+Assam	12	Lakhimpur
+Assam	13	Dibrugarh
+Assam	14	Jorhat
+Bihar	1	Valmiki Nagar
+Bihar	2	Paschim Champaran
+Bihar	3	Purvi Champaran
+Bihar	4	Sheohar
+Bihar	5	Sitamarhi
+Bihar	6	Madhubani
+Bihar	7	Jhanjharpur
+Bihar	8	Supaul
+Bihar	9	Araria
+Bihar	10	Kishanganj
+Bihar	11	Katihar
+Bihar	12	Purnia
+Bihar	13	Madhepura
+Bihar	14	Darbhanga
+Bihar	15	Muzaffarpur
+Bihar	16	Vaishali
+Bihar	17	Gopalganj
+Bihar	18	Siwan
+Bihar	19	Maharajganj
+Bihar	20	Saran
+Bihar	21	Hajipur
+Bihar	22	Ujiarpur
+Bihar	23	Samastipur
+Bihar	24	Begusarai
+Bihar	25	Khagaria
+Bihar	26	Bhagalpur
+Bihar	27	Banka
+Bihar	28	Munger
+Bihar	29	Nalanda
+Bihar	30	Patna Sahib
+Bihar	31	Patliputra
+Bihar	32	Arrah
+Bihar	33	Buxar
+Bihar	34	Sasaram
+Bihar	35	Karakat
+Bihar	36	Jahanabad
+Bihar	37	Aurangabad
+Bihar	38	Gaya
+Bihar	39	Nawada
+Bihar	40	Jamui
+Chandigarh	1	Chandigarh
+Chhattisgarh	1	Surguja
+Chhattisgarh	2	Raigarh
+Chhattisgarh	3	Janjgir-Champa
+Chhattisgarh	4	Korba
+Chhattisgarh	5	Bilaspur
+Chhattisgarh	6	Rajnandgaon
+Chhattisgarh	7	Durg
+Chhattisgarh	8	Raipur
+Chhattisgarh	9	Mahasamund
+Chhattisgarh	10	Bastar
+Chhattisgarh	11	Kanker
+Dadra and Nagar Haveli and Daman and Diu	1	Daman & Diu
+Dadra and Nagar Haveli and Daman and Diu	2	Dadar & Nagar Haveli
+Delhi	1	Chandni Chowk
+Delhi	2	North-East Delhi
+Delhi	3	East Delhi
+Delhi	4	New Delhi
+Delhi	5	North-West Delhi
+Delhi	6	West Delhi
+Delhi	7	South Delhi
+Goa	1	North Goa
+Goa	2	South Goa
+Gujarat	1	Kachchh
+Gujarat	2	Banaskantha
+Gujarat	3	Patan
+Gujarat	4	Mahesana
+Gujarat	5	Sabarkantha
+Gujarat	6	Gandhinagar
+Gujarat	7	Ahmedabad East
+Gujarat	8	Ahmedabad West
+Gujarat	9	Surendranagar
+Gujarat	10	Rajkot
+Gujarat	11	Porbandar
+Gujarat	12	Jamnagar
+Gujarat	13	Junagadh
+Gujarat	14	Amreli
+Gujarat	15	Bhavnagar
+Gujarat	16	Anand
+Gujarat	17	Kheda
+Gujarat	18	Panchmahal
+Gujarat	19	Dahod
+Gujarat	20	Vadodara
+Gujarat	21	Chhota Udaipur
+Gujarat	22	Bharuch
+Gujarat	23	Bardoli
+Gujarat	24	Surat
+Gujarat	25	Navsari
+Gujarat	26	Valsad
+Haryana	1	Ambala
+Haryana	2	Kurukshetra
+Haryana	3	Sirsa
+Haryana	4	Hisar
+Haryana	5	Karnal
+Haryana	6	Sonipat
+Haryana	7	Rohtak
+Haryana	8	Bhiwani-Mahendragarh
+Haryana	9	Gurgaon
+Haryana	10	Faridabad
+Himachal Pradesh	1	Kangra
+Himachal Pradesh	2	Mandi
+Himachal Pradesh	3	Hamirpur
+Himachal Pradesh	4	Shimla
+Jammu and Kashmir	1	Baramulla
+Jammu and Kashmir	2	Srinagar
+Jammu and Kashmir	3	Anantnag-Rajouri
+Jammu and Kashmir	4	Udhampur
+Jammu and Kashmir	5	Jammu
+Jharkhand	1	Rajmahal
+Jharkhand	2	Dumka
+Jharkhand	3	Godda
+Jharkhand	4	Chatra
+Jharkhand	5	Kodarma
+Jharkhand	6	Giridih
+Jharkhand	7	Dhanbad
+Jharkhand	8	Ranchi
+Jharkhand	9	Jamshedpur
+Jharkhand	10	Singhbhum
+Jharkhand	11	Khunti
+Jharkhand	12	Lohardaga
+Jharkhand	13	Palamau
+Jharkhand	14	Hazaribagh
+Karnataka	1	Chikkodi
+Karnataka	2	Belgaum
+Karnataka	3	Bagalkot
+Karnataka	4	Bijapur
+Karnataka	5	Gulbarga
+Karnataka	6	Raichur
+Karnataka	7	Bidar
+Karnataka	8	Koppal
+Karnataka	9	Bellary
+Karnataka	10	Haveri
+Karnataka	11	Dharwad
+Karnataka	12	Uttara Kannada
+Karnataka	13	Davanagere
+Karnataka	14	Shimoga
+Karnataka	15	Udupi Chikmagalur
+Karnataka	16	Hassan
+Karnataka	17	Dakshina Kannada
+Karnataka	18	Chitradurga
+Karnataka	19	Tumkur
+Karnataka	20	Mandya
+Karnataka	21	Mysore
+Karnataka	22	Chamarajanagar
+Karnataka	23	Bangalore Rural
+Karnataka	24	Bangalore North
+Karnataka	25	Bangalore Central
+Karnataka	26	Bangalore South
+Karnataka	27	Chikkballapur
+Karnataka	28	Kolar
+Kerala	1	Kasaragod
+Kerala	2	Kannur
+Kerala	3	Vadakara
+Kerala	4	Wayanad
+Kerala	5	Kozhikode
+Kerala	6	Malappuram
+Kerala	7	Ponnani
+Kerala	8	Palakkad
+Kerala	9	Alathur
+Kerala	10	Thrissur
+Kerala	11	Chalakudy
+Kerala	12	Ernakulam
+Kerala	13	Idukki
+Kerala	14	Kottayam
+Kerala	15	Alappuzha
+Kerala	16	Mavelikkara
+Kerala	17	Pathanamthitta
+Kerala	18	Kollam
+Kerala	19	Attingal
+Kerala	20	Thiruvananthapuram
+Ladakh	1	Ladakh
+Lakshadweep	1	Lakshadweep
+Madhya Pradesh	1	Morena
+Madhya Pradesh	2	Bhind
+Madhya Pradesh	3	Gwalior
+Madhya Pradesh	4	Guna
+Madhya Pradesh	5	Sagar
+Madhya Pradesh	6	Tikamgarh
+Madhya Pradesh	7	Damoh
+Madhya Pradesh	8	Khajuraho
+Madhya Pradesh	9	Satna
+Madhya Pradesh	10	Rewa
+Madhya Pradesh	11	Sidhi
+Madhya Pradesh	12	Shahdol
+Madhya Pradesh	13	Jabalpur
+Madhya Pradesh	14	Mandla
+Madhya Pradesh	15	Balaghat
+Madhya Pradesh	16	Chhindwara
+Madhya Pradesh	17	Hoshangabad
+Madhya Pradesh	18	Vidisha
+Madhya Pradesh	19	Bhopal
+Madhya Pradesh	20	Rajgarh
+Madhya Pradesh	21	Dewas
+Madhya Pradesh	22	Ujjain
+Madhya Pradesh	23	Mandsour
+Madhya Pradesh	24	Ratlam
+Madhya Pradesh	25	Dhar
+Madhya Pradesh	26	Indore
+Madhya Pradesh	27	Khargone
+Madhya Pradesh	28	Khandwa
+Madhya Pradesh	29	Betul
+Maharashtra	1	Nandurbar
+Maharashtra	2	Dhule
+Maharashtra	3	Jalgaon
+Maharashtra	4	Raver
+Maharashtra	5	Buldhana
+Maharashtra	6	Akola
+Maharashtra	7	Amravati
+Maharashtra	8	Wardha
+Maharashtra	9	Ramtek
+Maharashtra	10	Nagpur
+Maharashtra	11	Bhandara Gondiya
+Maharashtra	12	Gadchiroli - Chimur
+Maharashtra	13	Chandrapur
+Maharashtra	14	Yavatmal- Washim
+Maharashtra	15	Hingoli
+Maharashtra	16	Nanded
+Maharashtra	17	Parbhani
+Maharashtra	18	Jalna
+Maharashtra	19	Aurangabad
+Maharashtra	20	Dindori
+Maharashtra	21	Nashik
+Maharashtra	22	Palghar
+Maharashtra	23	Bhiwandi
+Maharashtra	24	Kalyan
+Maharashtra	25	Thane
+Maharashtra	26	Mumbai North
+Maharashtra	27	Mumbai North West
+Maharashtra	28	Mumbai North East
+Maharashtra	29	Mumbai North Central
+Maharashtra	30	Mumbai South Central
+Maharashtra	31	Mumbai South
+Maharashtra	32	Raigad
+Maharashtra	33	Maval
+Maharashtra	34	Pune
+Maharashtra	35	Baramati
+Maharashtra	36	Shirur
+Maharashtra	37	Ahmednagar
+Maharashtra	38	Shirdi
+Maharashtra	39	Beed
+Maharashtra	40	Osmanabad
+Maharashtra	41	Latur
+Maharashtra	42	Solapur
+Maharashtra	43	Madha
+Maharashtra	44	Sangli
+Maharashtra	45	Satara
+Maharashtra	46	Ratnagiri- Sindhudurg
+Maharashtra	47	Kolhapur
+Maharashtra	48	Hatkanangale
+Manipur	1	Inner Manipur
+Manipur	2	Outer Manipur
+Meghalaya	1	Shillong
+Meghalaya	2	Tura
+Mizoram	1	Mizoram
+Nagaland	1	Nagaland
+Odisha	1	Bargarh
+Odisha	2	Sundargarh
+Odisha	3	Sambalpur
+Odisha	4	Keonjhar
+Odisha	5	Mayurbhanj
+Odisha	6	Balasore
+Odisha	7	Bhadrak
+Odisha	8	Jajpur
+Odisha	9	Dhenkanal
+Odisha	10	Bolangir
+Odisha	11	Kalahandi
+Odisha	12	Nabarangpur
+Odisha	13	Kandhamal
+Odisha	14	Cuttack
+Odisha	15	Kendrapara
+Odisha	16	Jagatsinghpur
+Odisha	17	Puri
+Odisha	18	Bhubaneswar
+Odisha	19	Aska
+Odisha	20	Berhampur
+Odisha	21	Koraput
+Puducherry	1	Puducherry
+Punjab	1	Gurdaspur
+Punjab	2	Amritsar
+Punjab	3	Khadoor Sahib
+Punjab	4	Jalandhar
+Punjab	5	Hoshiarpur
+Punjab	6	Anandpur Sahib
+Punjab	7	Ludhiana
+Punjab	8	Fatehgarh Sahib
+Punjab	9	Faridkot
+Punjab	10	Firozpur
+Punjab	11	Bathinda
+Punjab	12	Sangrur
+Punjab	13	Patiala
+Rajasthan	1	Ganganagar
+Rajasthan	2	Bikaner
+Rajasthan	3	Churu
+Rajasthan	4	Jhunjhunu
+Rajasthan	5	Sikar
+Rajasthan	6	Jaipur Rural
+Rajasthan	7	Jaipur
+Rajasthan	8	Alwar
+Rajasthan	9	Bharatpur
+Rajasthan	10	Karauli-Dholpur
+Rajasthan	11	Dausa
+Rajasthan	12	Tonk-Sawai Madhopur
+Rajasthan	13	Ajmer
+Rajasthan	14	Nagaur
+Rajasthan	15	Pali
+Rajasthan	16	Jodhpur
+Rajasthan	17	Barmer
+Rajasthan	18	Jalore
+Rajasthan	19	Udaipur
+Rajasthan	20	Banswara
+Rajasthan	21	Chittorgarh
+Rajasthan	22	Rajsamand
+Rajasthan	23	Bhilwara
+Rajasthan	24	Kota
+Rajasthan	25	Jhalawar-Baran
+Sikkim	1	Sikkim
+Tamil Nadu	1	Tiruvallur
+Tamil Nadu	2	Chennai North
+Tamil Nadu	3	Chennai South
+Tamil Nadu	4	Chennai Central
+Tamil Nadu	5	Sriperumbudur
+Tamil Nadu	6	Kancheepuram
+Tamil Nadu	7	Arakkonam
+Tamil Nadu	8	Vellore
+Tamil Nadu	9	Krishnagiri
+Tamil Nadu	10	Dharmapuri
+Tamil Nadu	11	Tiruvannamalai
+Tamil Nadu	12	Arani
+Tamil Nadu	13	Viluppuram
+Tamil Nadu	14	Kallakurichi
+Tamil Nadu	15	Salem
+Tamil Nadu	16	Namakkal
+Tamil Nadu	17	Erode
+Tamil Nadu	18	Tiruppur
+Tamil Nadu	19	Nilgiris
+Tamil Nadu	20	Coimbatore
+Tamil Nadu	21	Pollachi
+Tamil Nadu	22	Dindigul
+Tamil Nadu	23	Karur
+Tamil Nadu	24	Tiruchirappalli
+Tamil Nadu	25	Perambalur
+Tamil Nadu	26	Cuddalore
+Tamil Nadu	27	Chidambaram
+Tamil Nadu	28	Mayiladuthurai
+Tamil Nadu	29	Nagapattinam
+Tamil Nadu	30	Thanjavur
+Tamil Nadu	31	Sivaganga
+Tamil Nadu	32	Madurai
+Tamil Nadu	33	Theni
+Tamil Nadu	34	Virudhunagar
+Tamil Nadu	35	Ramanathapuram
+Tamil Nadu	36	Thoothukkudi
+Tamil Nadu	37	Tenkasi
+Tamil Nadu	38	Tirunelveli
+Tamil Nadu	39	Kanniyakumari
+Telangana	1	Adilabad
+Telangana	2	Peddapalle
+Telangana	3	Karimnagar
+Telangana	4	Nizamabad
+Telangana	5	Zahirabad
+Telangana	6	Medak
+Telangana	7	Malkajgiri
+Telangana	8	Secunderabad
+Telangana	9	Hyderabad
+Telangana	10	Chevella
+Telangana	11	Mahbubnagar
+Telangana	12	Nagarkurnool
+Telangana	13	Nalgonda
+Telangana	14	Bhongir
+Telangana	15	Warangal
+Telangana	16	Mahabubabad
+Telangana	17	Khammam
+Tripura	1	Tripura West
+Tripura	2	Tripura East
+Uttar Pradesh	1	Saharanpur
+Uttar Pradesh	2	Kairana
+Uttar Pradesh	3	Muzaffarnagar
+Uttar Pradesh	4	Bijnor
+Uttar Pradesh	5	Nagina
+Uttar Pradesh	6	Moradabad
+Uttar Pradesh	7	Rampur
+Uttar Pradesh	8	Sambhal
+Uttar Pradesh	9	Amroha
+Uttar Pradesh	10	Meerut
+Uttar Pradesh	11	Baghpat
+Uttar Pradesh	12	Ghaziabad
+Uttar Pradesh	13	Gautam Buddha Nagar
+Uttar Pradesh	14	Bulandshahr
+Uttar Pradesh	15	Aligarh
+Uttar Pradesh	16	Hathras
+Uttar Pradesh	17	Mathura
+Uttar Pradesh	18	Agra
+Uttar Pradesh	19	Fatehpur Sikri
+Uttar Pradesh	20	Firozabad
+Uttar Pradesh	21	Mainpuri
+Uttar Pradesh	22	Etah
+Uttar Pradesh	23	Badaun
+Uttar Pradesh	24	Aonla
+Uttar Pradesh	25	Bareilly
+Uttar Pradesh	26	Pilibhit
+Uttar Pradesh	27	Shahjahanpur
+Uttar Pradesh	28	Kheri
+Uttar Pradesh	29	Dhaurahra
+Uttar Pradesh	30	Sitapur
+Uttar Pradesh	31	Hardoi
+Uttar Pradesh	32	Misrikh
+Uttar Pradesh	33	Unnao
+Uttar Pradesh	34	Mohanlalganj
+Uttar Pradesh	35	Lucknow
+Uttar Pradesh	36	Rae Bareli
+Uttar Pradesh	37	Amethi
+Uttar Pradesh	38	Sultanpur
+Uttar Pradesh	39	Pratapgarh
+Uttar Pradesh	40	Farrukhabad
+Uttar Pradesh	41	Etawah
+Uttar Pradesh	42	Kannauj
+Uttar Pradesh	43	Kanpur
+Uttar Pradesh	44	Akbarpur
+Uttar Pradesh	45	Jalaun
+Uttar Pradesh	46	Jhansi
+Uttar Pradesh	47	Hamirpur
+Uttar Pradesh	48	Banda
+Uttar Pradesh	49	Fatehpur
+Uttar Pradesh	50	Kaushambi
+Uttar Pradesh	51	Phulpur
+Uttar Pradesh	52	Allahabad
+Uttar Pradesh	53	Barabanki
+Uttar Pradesh	54	Faizabad
+Uttar Pradesh	55	Ambedkar Nagar
+Uttar Pradesh	56	Baharaich
+Uttar Pradesh	57	Kaiserganj
+Uttar Pradesh	58	Shrawasti
+Uttar Pradesh	59	Gonda
+Uttar Pradesh	60	Domariyaganj
+Uttar Pradesh	61	Basti
+Uttar Pradesh	62	Sant Kabir Nagar
+Uttar Pradesh	63	Maharajganj
+Uttar Pradesh	64	Gorakhpur
+Uttar Pradesh	65	Kushi Nagar
+Uttar Pradesh	66	Deoria
+Uttar Pradesh	67	Bansgaon
+Uttar Pradesh	68	Lalganj
+Uttar Pradesh	69	Azamgarh
+Uttar Pradesh	70	Ghosi
+Uttar Pradesh	71	Salempur
+Uttar Pradesh	72	Ballia
+Uttar Pradesh	73	Jaunpur
+Uttar Pradesh	74	Machhlishahr
+Uttar Pradesh	75	Ghazipur
+Uttar Pradesh	76	Chandauli
+Uttar Pradesh	77	Varanasi
+Uttar Pradesh	78	Bhadohi
+Uttar Pradesh	79	Mirzapur
+Uttar Pradesh	80	Robertsganj
+Uttarakhand	1	Tehri Garhwal
+Uttarakhand	2	Garhwal
+Uttarakhand	3	Almora
+Uttarakhand	4	Nainital-Udhamsingh Nagar
+Uttarakhand	5	Haridwar
+West Bengal	1	Coochbehar
+West Bengal	2	Alipurduars
+West Bengal	3	Jalpaiguri
+West Bengal	4	Darjeeling
+West Bengal	5	Raiganj
+West Bengal	6	Balurghat
+West Bengal	7	Maldaha Uttar
+West Bengal	8	Maldaha Dakshin
+West Bengal	9	Jangipur
+West Bengal	10	Baharampur
+West Bengal	11	Murshidabad
+West Bengal	12	Krishnanagar
+West Bengal	13	Ranaghat
+West Bengal	14	Bangaon
+West Bengal	15	Barrackpur
+West Bengal	16	Dum Dum
+West Bengal	17	Barasat
+West Bengal	18	Basirhat
+West Bengal	19	Joynagar
+West Bengal	20	Mathurapur
+West Bengal	21	Diamond Harbour
+West Bengal	22	Jadavpur
+West Bengal	23	Kolkata Dakshin
+West Bengal	24	Kolkata Uttar
+West Bengal	25	Howrah
+West Bengal	26	Uluberia
+West Bengal	27	Srerampur
+West Bengal	28	Hooghly
+West Bengal	29	Arambagh
+West Bengal	30	Tamluk
+West Bengal	31	Kanthi
+West Bengal	32	Ghatal
+West Bengal	33	Jhargram
+West Bengal	34	Medinipur
+West Bengal	35	Purulia
+West Bengal	36	Bankura
+West Bengal	37	Bishnupur
+West Bengal	38	Bardhaman Purba
+West Bengal	39	Bardhaman-Durgapur
+West Bengal	40	Asansol
+West Bengal	41	Bolpur
+West Bengal	42	Birbhum

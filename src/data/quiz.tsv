@@ -1,0 +1,11 @@
+# statement	true or false	explanation
+I need a Voter ID card (EPIC) to vote.	false	If you don't have your EPIC, you can show any one of 12 alternative photo IDs approved by the Election Commission, such as Aadhaar, PAN, Indian Passport or Driving Licence. Your name must still be on the electoral roll.
+Any government photo ID will be accepted at the booth.	false	Only the specific list of 12 IDs notified by the Election Commission is accepted, not any government-issued photo ID. Check the full list on voters.eci.gov.in.
+If I'm still in the queue when polling closes, I've missed my chance.	false	Anyone already in the queue at closing time must be allowed to vote. Join the queue before the notified closing hour.
+If my name is missing from the voter list, I can still vote with my ID.	false	If your name is not on the electoral roll, you cannot vote in that election. Check your name at electoralsearch.eci.gov.in or call 1950, and file Form 6 to get added.
+There is no way to check that the EVM recorded my vote correctly.	false	After you press the button, the VVPAT shows a paper slip with the serial number, name and symbol of your candidate for about 7 seconds before it drops into a sealed box.
+Registering to vote means going to a government office.	false	You can submit Form 6 online at voters.eci.gov.in or through the Voter Helpline App. You will typically need proof of age, proof of address and a passport-size photograph.
+The VVPAT slip stays visible for about 7 seconds.	true	After you press the button, the paper slip shows for about 7 seconds. Then it drops into a sealed box.
+You can use Form 6 to register as a new voter.	true	Form 6 is the form for new voters. You can submit it at voters.eci.gov.in or in the Voter Helpline App.
+You can press NOTA if you do not want to vote for any candidate.	true	NOTA means None of the Above. Its button is on the Ballot Unit with the candidates.
+The voter helpline number is 1950.	true	1950 is the toll-free helpline of the Election Commission of India.
